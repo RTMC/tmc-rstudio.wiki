@@ -3,5 +3,7 @@ The TMC R addin provides an UI for our [tester package](https://github.com/RTMC/
 
 ## Helpful links
 [Shiny app tutorial](http://shiny.rstudio.com/tutorial/)
+
 [Shiny gadgets](http://shiny.rstudio.com/articles/gadgets.html)
+
 [Shiny modules](https://shiny.rstudio.com/articles/modules.html)
